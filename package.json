@@ -1,0 +1,9 @@
+{
+    "name": "exercicio-ci-cd",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "timeout 5s node index.js || [ $? -eq 124 ]"
+    }
+}
